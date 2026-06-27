@@ -1,0 +1,51 @@
+id,name,skill_tags,difficulty,prerequisites,estimated_hours,resource_link
+1,Python Basics,"python,programming",Beginner,,10,https://www.learnpython.org/
+2,Statistics Fundamentals,"math,statistics",Beginner,,8,https://www.khanacademy.org/math/statistics-probability
+3,Web Development Basics,"web,html,css",Beginner,,12,https://www.freecodecamp.org/learn/
+4,Communication Skills,"soft skills,communication",Beginner,,6,https://www.coursera.org/learn/wharton-communication
+5,Data Structures,"python,programming,data structures",Intermediate,Python Basics,14,https://www.geeksforgeeks.org/data-structures/
+6,Linear Algebra,"math,linear algebra",Intermediate,Statistics Fundamentals,10,https://www.khanacademy.org/math/linear-algebra
+7,Project Management,"soft skills,management",Intermediate,Communication Skills,8,https://www.edx.org/course/project-management
+8,Machine Learning Intro,"python,ml,ai",Intermediate,Python Basics;Statistics Fundamentals,16,https://www.coursera.org/learn/machine-learning
+9,Database Fundamentals,"sql,database",Beginner,,10,https://www.codecademy.com/learn/learn-sql
+10,Advanced Python,"python,programming",Advanced,Python Basics;Data Structures,18,https://realpython.com/advanced-python/
+11,Public Speaking,"soft skills,communication",Intermediate,Communication Skills,7,https://www.toastmasters.org/find-a-club
+12,Calculus,"math,calculus",Intermediate,Statistics Fundamentals,12,https://www.khanacademy.org/math/calculus-1
+13,Frontend Frameworks,"web,javascript,frontend",Intermediate,Web Development Basics,15,https://react.dev/learn
+14,Backend Development,"web,python,backend",Intermediate,Python Basics;Web Development Basics,15,https://www.djangoproject.com/start/
+15,Time Management,"soft skills,productivity",Beginner,,5,https://www.coursera.org/learn/work-smarter-not-harder
+16,JavaScript Basics,"javascript,programming,web",Beginner,,10,https://javascript.info/
+17,Git and Version Control,"git,programming,development",Beginner,,6,https://www.atlassian.com/git/tutorials
+18,Data Analysis with Pandas,"python,data,analytics",Intermediate,Python Basics,12,https://www.kaggle.com/learn/pandas
+19,Deep Learning,"python,ai,ml,neural networks",Advanced,Machine Learning Intro,20,https://www.deeplearning.ai/
+20,Cybersecurity Basics,"security,networking",Beginner,,8,https://www.coursera.org/learn/intro-cyber-security
+21,Cloud Computing AWS,"cloud,aws,devops",Intermediate,,14,https://aws.amazon.com/training/
+22,Docker and Containers,"devops,docker,deployment",Intermediate,Backend Development,10,https://www.docker.com/101-tutorial
+23,API Design,"web,api,backend",Intermediate,Backend Development,9,https://swagger.io/resources/
+24,Mobile App Development,"mobile,android,ios",Intermediate,JavaScript Basics,18,https://reactnative.dev/docs/getting-started
+25,Data Visualization,"python,data,visualization",Intermediate,Data Analysis with Pandas,11,https://www.datacamp.com/courses/data-visualization-with-python
+26,Natural Language Processing,"python,nlp,ai,ml",Advanced,Machine Learning Intro,17,https://www.nltk.org/book/
+27,Critical Thinking,"soft skills,thinking",Beginner,,5,https://www.coursera.org/learn/critical-thinking-skills
+28,Leadership Skills,"soft skills,leadership,management",Intermediate,Communication Skills,9,https://www.edx.org/learn/leadership
+29,Java Programming,"java,programming",Beginner,,12,https://www.learnjavaonline.org/
+30,C++ Programming,"cpp,programming",Intermediate,,13,https://www.learncpp.com/
+31,System Design,"design,architecture,systems",Advanced,Data Structures;Database Fundamentals,16,https://github.com/donnemartin/system-design-primer
+32,Testing and QA,"testing,qa,programming",Intermediate,Python Basics,10,https://www.softwaretestinghelp.com/
+33,Agile Methodology,"agile,management,development",Beginner,,6,https://www.agilealliance.org/agile101/
+34,UI/UX Design,"design,ui,ux,frontend",Beginner,,10,https://www.coursera.org/learn/ui-ux-design
+35,Blockchain Basics,"blockchain,cryptocurrency",Intermediate,,12,https://www.blockchain.com/learning-portal
+36,Computer Vision,"python,cv,ai,ml",Advanced,Machine Learning Intro,19,https://opencv.org/courses/
+37,Probability Theory,"math,statistics,probability",Intermediate,Statistics Fundamentals,11,https://www.khanacademy.org/math/probability
+38,Algorithms,"programming,algorithms,data structures",Intermediate,Data Structures,15,https://www.geeksforgeeks.org/fundamentals-of-algorithms/
+39,Networking Fundamentals,"networking,infrastructure",Beginner,,9,https://www.cisco.com/c/en/us/training-events/training-certifications/
+40,Business Analytics,"business,analytics,data",Intermediate,Statistics Fundamentals,13,https://www.coursera.org/learn/business-analytics
+41,Financial Literacy,"finance,business,money",Beginner,,7,https://www.khanacademy.org/college-careers-more/financial-literacy
+42,Excel Mastery,"excel,data,spreadsheets",Beginner,,8,https://www.microsoft.com/en-us/microsoft-365/excel
+43,PowerBI Dashboards,"powerbi,data,visualization,bi",Intermediate,Excel Mastery,12,https://powerbi.microsoft.com/en-us/learning/
+44,Ethical Hacking,"security,hacking,cybersecurity",Advanced,Cybersecurity Basics;Networking Fundamentals,18,https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/
+45,Microservices Architecture,"backend,architecture,microservices",Advanced,Backend Development;API Design,14,https://microservices.io/
+46,Kubernetes,"devops,kubernetes,deployment,cloud",Advanced,Docker and Containers,13,https://kubernetes.io/docs/tutorials/
+47,TypeScript,"typescript,javascript,programming,web",Intermediate,JavaScript Basics,9,https://www.typescriptlang.org/docs/
+48,GraphQL,"api,graphql,backend,web",Intermediate,API Design,8,https://graphql.org/learn/
+49,Redis Caching,"database,cache,redis,backend",Intermediate,Database Fundamentals,7,https://redis.io/docs/
+50,Negotiation Skills,"soft skills,business,communication",Intermediate,Communication Skills,6,https://www.coursera.org/learn/negotiation-skills
